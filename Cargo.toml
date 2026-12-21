@@ -1,0 +1,6 @@
+[package]
+name = "envsentry"
+version = "0.1.0"
+edition = "2021"
+description = "Local secret hygiene scanner that redacts matched values"
+license = "MIT"
