@@ -1,0 +1,1 @@
+#[test] fn assignment_pattern_matches(){let s="API_KEY=redacted";assert!(s.to_ascii_lowercase().contains("api_key="));}
